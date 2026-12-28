@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SUNNYRISE NOVELS</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>☀ SUNNYRISE <span>NOVELS</span></h1>
+  <nav>
+    <a href="#" onclick="showHome()">Home</a>
+    <a href="#trending">Trending</a>
+    <a href="#genres">Genres</a>
+  </nav>
+  <button id="themeBtn">🌙</button>
+</header>
+
+<main id="homePage">
+  <section class="hero">
+    <div class="hero-content">
+      <p>SUNNYRISE ORIGINAL</p>
+      <h2>THE ETERNAL EMPEROR</h2>
+      <p>Betrayed in his first life. Reborn with a second chance.</p>
+      <button onclick="openNovel('eternal')">Read Now</button>
+    </div>
+  </section>
+
+  <section id="trending">
+    <h2>🔥 Trending Novels</h2>
+    <div class="novel-grid">
+
+      <article class="novel-card">
+        <div class="cover cover-one"></div>
+        <h3>The Eternal Emperor</h3>
+        <p>Fantasy • Revenge</p>
+        <button onclick="openNovel('eternal')">Read Novel</button>
+      </article>
+
+      <article class="novel-card">
+        <div class="cover cover-two"></div>
+        <h3>Moonlight Witch</h3>
+        <p>Fantasy • Romance</p>
+        <button onclick="openNovel('moonlight')">Read Novel</button>
+      </article>
+
+      <article class="novel-card">
+        <div class="cover cover-three"></div>
+        <h3>Sword Legend</h3>
+        <p>Action • Adventure</p>
+        <button onclick="openNovel('sword')">Read Novel</button>
+      </article>
+
+    </div>
+  </section>
+
+  <section id="genres">
+    <h2>Explore Genres</h2>
+    <div class="genres">
+      <button>Fantasy</button>
+      <button>Romance</button>
+      <button>Revenge</button>
+      <button>Action</button>
+      <button>Harem</button>
+      <button>Mystery</button>
+    </div>
+  </section>
+</main>
+
+<section id="novelDetails" class="reader-page" hidden>
+  <button onclick="showHome()">← Back to Home</button>
+  <h1 id="novelTitle"></h1>
+  <p id="novelGenre"></p>
+  <p id="novelDescription"></p>
+  <button onclick="openChapter(1)">Read Chapter 1</button>
+</section>
+
+<section id="chapterPage" class="reader-page" hidden>
+  <button onclick="showNovel()">← Back to Novel</button>
+  <h1 id="chapterTitle"></h1>
+  <div id="chapterText" class="chapter-text"></div>
+
+  <div class="chapter-buttons">
+    <button id="previousBtn" onclick="changeChapter(-1)">Previous</button>
+    <button id="nextBtn" onclick="changeChapter(1)">Next Chapter</button>
+  </div>
+</section>
+
+<footer>
+  <h2>SUNNYRISE NOVELS</h2>
+  <p>Every story begins with imagination.</p>
+  <p>© 2026 SUNNYRISE NOVELS</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+
